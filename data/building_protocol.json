@@ -1,0 +1,39 @@
+{
+  "record": 15516419,
+  "healthy": [
+    11,
+    12,
+    13,
+    14
+  ],
+  "damaged": [
+    15,
+    16,
+    17
+  ],
+  "channels": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "inputs": [
+    "Gx",
+    "Gy"
+  ],
+  "band": [
+    1,
+    20
+  ],
+  "primary_budget": 15,
+  "frequency_bins": 77,
+  "limitations": [
+    "one structure",
+    "one damage mechanism",
+    "seven recordings",
+    "shared reference folds",
+    "broadband retrospective bin selection, not acquisition savings",
+    "heuristic threshold",
+    "no independent external calibration"
+  ]
+}
